@@ -229,4 +229,4 @@ License
 
 HTML to PDF rendering for Symfony is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
-&copy; 2026 [Jul6Art](https://devinthehood.com/)
+&copy; 2027 [Jul6Art](https://devinthehood.com/)
